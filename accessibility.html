@@ -19,16 +19,15 @@
   <p><em>Last updated December 16, 2026.</em></p>
 
   <h2>Which version this covers</h2>
-  <p>Most of the improvements below arrive in <strong>version 1.3.0</strong> of the iPhone app, which is in testing now. The current App Store version (1.2.0) has fewer of them: it supports Dynamic Type and standard iOS controls, but VoiceOver labels are incomplete and it does not adapt to Reduce Motion. We will update this page when 1.3.0 is released.</p>
+  <p>Most of the improvements below arrive in <strong>version 1.3.0</strong> of the iPhone app, which is in testing now. The current App Store version (1.2.0) has fewer of them: VoiceOver labels are incomplete and it does not adapt to Reduce Motion. We will update this page when 1.3.0 is released.</p>
 
   <h2>What is supported (version 1.3.0)</h2>
   <ul>
     <li><strong>VoiceOver:</strong> every button has a role and a label. The training table is read in order: the spot, the seats (for example "Cutoff, you, 30 big blinds"), your two cards ("Seven of hearts, Ten of clubs"), the answer buttons, and then the result is announced. Each cell of a range chart is read with its strategy (for example "Ace King suited: Raise 60%, Call 40%"). Decorative elements are hidden from VoiceOver.</li>
     <li><strong>Dynamic Type:</strong> text follows your iOS text size. The poker table, the cards and the range chart grid grow only up to 1.3 times, so they still fit on screen.</li>
     <li><strong>Reduce Motion:</strong> when it's on in iOS settings, animations (cards being dealt, the chip moving to the pot, level-ups and other moments) become short fades.</li>
-    <li><strong>Colour:</strong> results are never shown by colour alone: they use ✓ / ✕ / ◐ symbols and words ("Correct", "Mistake", "Mixed"). Chart cells carry text labels and all-in cells have a hatch pattern. The accent colour was changed so it is clearly different from the Raise colour for red-green colour-blind players. Text meets contrast targets against its background.</li>
+    <li><strong>Colour:</strong> results are never shown by colour alone: they use ✓ / ✕ / ◐ symbols and words ("Correct", "Mistake", "Mixed"). Chart cells carry text labels and all-in cells have a hatch pattern. The accent colour was changed so it is clearly different from the Raise colour for red-green colour-blind players. Low-contrast secondary text was made lighter so it is easier to read.</li>
     <li><strong>Sounds and haptics</strong> can be turned off in Profile.</li>
-    <li><strong>Touch targets</strong> are at least 44 by 44 points.</li>
   </ul>
 
   <h2>Known gaps</h2>
@@ -36,6 +35,7 @@
     <li>We have not yet tested the range charts on a device with the iOS colour filters (Deuteranopia, Protanopia, Tritanopia). Some chart colours may still be hard to tell apart for some players; the tap-to-inspect panel always shows the exact strategy in words.</li>
     <li>A full VoiceOver walkthrough of every screen on a device is still in progress; some screens may read in an awkward order.</li>
     <li>At the largest accessibility text sizes, some screens need scrolling and the table and cards stay at their capped size.</li>
+    <li>A few small controls (for example the ⋯ button on leaderboard rows) are smaller than the recommended 44 by 44 points; the same actions are also available by long-pressing the row or through VoiceOver actions.</li>
     <li>The app is in English only.</li>
     <li>This statement has not been reviewed by an outside accessibility auditor, and we don't claim formal conformance with a standard yet.</li>
   </ul>
