@@ -15,7 +15,7 @@
 
 <main>
   <h1>Support</h1>
-  <p class="lead">GTO Trainer: Poker Preflop helps you master preflop poker strategy for tournaments with training hands graded against approximate game-theory-optimal (GTO) ranges, range charts, ELO ratings and daily quests.</p>
+  <p class="lead">GTO Trainer: Poker Preflop helps you master preflop poker strategy for tournaments with training hands graded against approximate game-theory-optimal (GTO) ranges, range charts, XP and levels, Ranked play, a daily challenge and daily quests.</p>
 
   <div class="card">
     <h2 class="card-title">Contact us</h2>
@@ -44,12 +44,38 @@
 
   <details>
     <summary>Is my progress saved if I change phones?</summary>
-    <p>Yes. Your ELO rating, statistics and quest progress are stored with your account, not on the device. Sign in with the same method on your new phone and everything will be there.</p>
+    <p>Yes. Your XP, Ranked rating, statistics and quest progress are stored with your account, not on the device. Sign in with the same method on your new phone and everything will be there.</p>
   </details>
 
   <details>
     <summary>Who can see my username and rating?</summary>
-    <p>Your username, ELO rating, weekly rating gain and best streak appear on the in-app leaderboards, visible to other signed-in players. On the weekly board they can also see how many hands you played that week and your accuracy. Your email address and detailed statistics are private. See our <a href="privacy.html#visible">Privacy Policy</a> for details.</p>
+    <p>Your username, XP, weekly XP gain and best streak appear on the in-app leaderboards, visible to other signed-in players. On the weekly board they can also see how many hands you played that week and your accuracy. If you play Ranked, your Ranked rating, best Ranked streak, Ranked hands and accuracy appear on the Ranked boards (after 30 Ranked hands), and your daily challenge score and time appear on that day's board. Your email address and detailed statistics are private. See our <a href="privacy.html#visible">Privacy Policy</a> for details.</p>
+  </details>
+
+  <details>
+    <summary>What is Ranked?</summary>
+    <p>Ranked is a test mode. You get 10 hands, answer each one without feedback, and see your results at the end: which hands were right, how many big blinds each mistake cost, and how your <strong>Ranked rating</strong> changed. Correct means you chose an action the chart plays at least sometimes, or one that costs almost nothing. A session has a 30-minute limit from when you start it; a session that runs out is graded as all mistakes. If you lose your connection, the App keeps your answers and sends them when you are back online, as long as the time limit has not passed.</p>
+    <p>Ranked is a test of what you know, so looking at charts or other help during a session is cheating. Answer times are checked automatically for signs of cheating, and flagged sessions are reviewed by a person. See the <a href="terms.html#conduct">Terms</a>.</p>
+  </details>
+
+  <details>
+    <summary>What is the daily challenge?</summary>
+    <p>Every day everyone gets the same 10 hands, with one try. The daily board ranks players by big blinds lost, then correct answers, then time. A new challenge starts every day at midnight Israel time.</p>
+  </details>
+
+  <details>
+    <summary>Who writes the explanations under "Why?"?</summary>
+    <p>The coach explanations were written with AI assistance and then checked automatically against the chart they explain; they are labelled <strong>AI-assisted, checked against the chart</strong>. If a chart changes and an explanation no longer matches it, the App hides that explanation. Nothing is generated live and no data is sent to an AI service. If an explanation looks wrong, email us with the spot and hand.</p>
+  </details>
+
+  <details>
+    <summary>Where do the charts come from?</summary>
+    <p>From our own solves: the push/fold charts from our own push/fold solver, and the opening and facing-an-open charts from the open-source solver <strong>GTOpen</strong> (Apache License 2.0), run on our own computers. See <a href="#acknowledgements">Acknowledgements</a> below. They are models under simplified assumptions, not a guarantee of optimal play.</p>
+  </details>
+
+  <details>
+    <summary>How do I report an offensive username?</summary>
+    <p>On any leaderboard, tap <strong>&middot;&middot;&middot;</strong> next to the player (or press and hold the row) and choose <strong>Report username</strong>. This opens an email to us with the name filled in. We review every report and may hide or rename the name.</p>
   </details>
 
   <details>
@@ -59,7 +85,8 @@
 
   <details id="delete">
     <summary>How do I delete my account?</summary>
-    <p>In the App, go to your <strong>Profile</strong>, tap <strong>Delete account</strong>, then <strong>Delete permanently</strong>. This permanently removes your account and all associated data, including your username, ELO rating, statistics and quest progress. It cannot be undone.</p>
+    <p>In the App, go to your <strong>Profile</strong>, tap <strong>Delete account</strong>, then <strong>Delete permanently</strong>. This permanently removes your account and all associated data, including your username, XP, Ranked rating and sessions, daily challenge entries, statistics and quest progress. It cannot be undone.</p>
+    <p>If you signed in with Apple, the App first asks you to confirm with Apple, so that we can also remove the App from your Apple ID.</p>
     <p>Can't access the App? Email <a href="mailto:barak.dekel2002@gmail.com">barak.dekel2002@gmail.com</a> from the email address on your account and ask us to delete it.</p>
   </details>
 
